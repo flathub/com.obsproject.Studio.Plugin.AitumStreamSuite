@@ -17,8 +17,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/Aitum/obs-aitum-stream-suite.git
-        tag: 1.2.6
-        commit: dd95dea8565db1e85d2e548c7b3d832925b88f27
+        tag: 1.2.7
+        commit: e82444167e0e642a912d01efe089d44749be5526
         x-checker-data:
           type: git
           is-main-source: true
